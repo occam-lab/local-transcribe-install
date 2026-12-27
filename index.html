@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en-SG">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Install Local Transcribe | Occam</title>
+<meta name="description" content="Download Local Transcribe for Mac, set it up, and file your first call.">
+<link rel="icon" href="images/icon.png">
+<link rel="preload" href="fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a href="https://www.occamlab.com.sg/"><img src="images/occam.svg" alt="Occam" width="132" height="30"></a>
+    <nav aria-label="On this page">
+      <a href="#install">Install</a>
+      <a href="#setup">Set up</a>
+      <a href="#calls">Each call</a>
+      <a href="#help">Help</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <img class="icon" src="images/icon.png" alt="" width="210" height="210">
+    <div class="pitch">
+      <h1>Local Transcribe</h1>
+      <p class="lead">Tidies your MacWhisper transcripts, names them, and files them in the right client folder. You check, then click once.</p>
+      <a class="download" href="https://github.com/occam-lab/local-transcribe-install/releases/latest/download/Local-Transcribe.zip">Download for Mac</a>
+      <p class="fine">Always the latest version. About 52 MB, checked by Apple.</p>
+    </div>
+  </div>
+</section>
+
+<section id="install">
+  <div class="wrap split">
+    <div>
+      <h2>Before you start</h2>
+      <p>For the Occam team. You need all four of these.</p>
+      <ul class="needs">
+        <li><b>A Mac with an Apple chip</b> and macOS 14 or later. Look under Apple menu &gt; About This Mac.</li>
+        <li><b>MacWhisper Pro</b>, which records and transcribes the calls.</li>
+        <li><b>The 02 Client Projects folder</b>, synced to your Mac with OneDrive.</li>
+        <li><b>Your Claude Console invitation</b>, accepted. Then wait until you hear that your access is ready, or the sign-in won’t work.</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Install</h2>
+      <ol class="steps">
+        <li>Download the app and unpack the zip with a double-click.</li>
+        <li>Drag <b>Local Transcribe</b> into your <b>Applications</b> folder, before you open it.</li>
+        <li>Open it from Applications. If your Mac says it was downloaded from the internet, choose <b>Open</b>.</li>
+        <li>Allow notifications. That’s how you hear that a transcript is ready.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section id="setup" class="pale">
+  <div class="wrap">
+    <h2>Set up, once</h2>
+    <p class="intro">The app walks you through three steps, in about two minutes.</p>
+    <ol class="three">
+      <li>
+        <h3>Choose your client folder</h3>
+        <p>Pick your synced <b>02 Client Projects</b> folder. If macOS asks about files managed by OneDrive, choose <b>Allow</b>.</p>
+      </li>
+      <li>
+        <h3>Sign in to Claude</h3>
+        <p>Your browser opens. Use the work email that was invited, then go back to the app.</p>
+      </li>
+      <li>
+        <h3>Connect MacWhisper</h3>
+        <p>Copy the address from the app. In MacWhisper, open <b>Settings &gt; Integrations &gt; Custom Webhook</b>, paste it and press <b>Return</b>. Turn off <b>Automatically send after finished transcription</b>.</p>
+      </li>
+    </ol>
+    <p class="note">The address works only on your Mac and contains a secret, so don’t share it.</p>
+  </div>
+</section>
+
+<section id="calls">
+  <div class="wrap">
+    <h2>For each call</h2>
+    <p class="intro">Two steps in MacWhisper, then the rest in Local Transcribe. The people and projects in these examples are invented.</p>
+
+    <ol class="walk">
+      <li>
+        <div>
+          <h3>Name the speakers in MacWhisper</h3>
+          <p>When the transcript is done, check that each speaker has the right name. MacWhisper recognises voices it has heard before, but it can be wrong.</p>
+          <p>You can leave someone as “Speaker 2”. Local Transcribe suggests who it could be, and why.</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <h3>Send the transcript</h3>
+          <p>In MacWhisper’s right sidebar, choose <b>Send transcript to… &gt; Custom</b>. Then carry on with your work. A notification tells you when it’s ready.</p>
+          <p>Claude fixes misheard words, removes filler and marks gaps in the audio. It doesn’t summarise or add action items.</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <h3>Settle the highlights</h3>
+          <p>A highlight marks something that was probably misheard and could change what was agreed. Click it, then pick what was meant or type your own words.</p>
+          <p>Not sure? Leave it marked, and the note goes into the file.</p>
+          <p class="keys"><kbd>⌘G</kbd> next highlight <kbd>⌘Z</kbd> undo <kbd>⌘E</kbd> show the original</p>
+        </div>
+        <figure class="mac" id="demo">
+          <p class="who">Priya</p>
+          <p>The registration form is almost done. The volunteer app is separate, and we’re still working on it. I think we can <span class="words">send it</span> by next Tuesday<span class="mark"> not clear if “it” is the app or the form</span>.</p>
+          <div class="panel">
+            <p class="heard">Heard: “…that one we are still working on it. I think we can send it by next Tuesday…”</p>
+            <button type="button" data-words="send the form"><i>1</i>send the form</button>
+            <button type="button" data-words="send the app"><i>2</i>send the app</button>
+            <button type="button" data-words="send it"><i>3</i>Keep “send it”</button>
+          </div>
+          <figcaption><span role="status">Try it: pick what Priya meant.</span> <button type="button" class="again" hidden>Start again</button></figcaption>
+        </figure>
+      </li>
+      <li>
+        <div>
+          <h3>Check the card and file it</h3>
+          <p>Beside the transcript, check four things:</p>
+          <ul>
+            <li><b>Topic.</b> It becomes the file name.</li>
+            <li><b>Date.</b> MacWhisper doesn’t pass it on. If the call was on another day, click that day.</li>
+            <li><b>Speakers.</b> Fill in the names you know.</li>
+            <li><b>Project.</b> If the right one isn’t listed, click <b>Show all projects</b>.</li>
+          </ul>
+          <p>Then click <b>File it</b>. The transcript goes into the project’s minutes folder. A project without that folder can’t be filed to until you create it.</p>
+        </div>
+        <figure class="mac card" aria-label="Example of the card for filing a call">
+          <p class="title">File this call</p>
+          <p class="label">Topic</p>
+          <p class="field">Registration and Volunteer App</p>
+          <p class="label">Date of the call</p>
+          <p class="days"><span>Mon<b>21</b></span><span class="on">Tue<b>22</b></span><span>Wed<b>23</b></span><span>Thu<b>24</b></span><span>Fri<b>25</b></span><span>Sat<b>26</b></span><span>Sun<b>27</b></span></p>
+          <p class="file">File name: 261222 Registration and Volunteer App.md</p>
+          <p class="label">Speaker 4</p>
+          <p class="field empty">Rosnah?</p>
+          <p class="clue">Could be Rosnah. Answers when Marcus asks Aunty Rosnah if there is anything else.</p>
+          <p class="label">Project</p>
+          <p class="radio on">Harbour Lights 2027</p>
+          <p class="radio">Harbour Lights 2026</p>
+          <p class="foot"><span>Discard</span><span class="primary">File it</span></p>
+        </figure>
+      </li>
+      <li>
+        <div>
+          <h3>Tell the project team</h3>
+          <p>Click <b>Copy for Teams</b> and paste the message into the project’s chat. It links to the file in SharePoint, once OneDrive has uploaded it.</p>
+          <p>If the card offers new names or terms, tick the right ones and click <b>Add</b>. Claude checks later calls against them.</p>
+        </div>
+        <figure class="chat" aria-label="Example of the message in Teams">
+          <p>Call transcript for Harbour Lights 2027: <u>261222 Registration and Volunteer App</u></p>
+        </figure>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="help" class="dark">
+  <div class="wrap">
+    <h2>If something’s not right</h2>
+    <dl>
+      <div><dt>No projects appear, or it says it’s waiting for your folder</dt>
+      <dd>Look for a macOS question behind your other windows, and choose <b>Allow</b>. If you chose Don’t Allow, open System Settings &gt; Privacy &amp; Security &gt; Files &amp; Folders and allow Local Transcribe there.</dd></div>
+      <div><dt>The sign-in doesn’t finish</dt>
+      <dd>Your access may not be ready yet. Ask whoever invited you to Claude Console.</dd></div>
+      <div><dt>“Custom” is missing in MacWhisper</dt>
+      <dd>It only appears once the address is saved. Paste it again and press Return. You can also export the transcript and drop the file on the Local Transcribe window.</dd></div>
+      <div><dt>A call can’t be tidied</dt>
+      <dd>Check your internet connection and try again. The team shares a monthly limit, so if the app says it’s used up, tell whoever sent you here.</dd></div>
+      <div><dt>The tidied version looks wrong</dt>
+      <dd>Press ⌘E to compare it with the original before you file. Claude can miss mistakes, so read the important parts.</dd></div>
+      <div><dt>There’s a new version</dt>
+      <dd>Quit Local Transcribe, download it again and replace the one in Applications. Your settings and open calls stay.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="private">
+  <div class="wrap">
+    <h2>Where your calls go</h2>
+    <p>The transcript, your project folder names and the terms that fit the call go to Claude, through Occam’s own account. The tidied version goes into the client folder. Calls you haven’t filed yet stay on your Mac, and their original is removed from the app once you file or discard them. MacWhisper keeps its own copy.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="images/occam.svg" alt="Occam" width="132" height="30">
+    <p>© The Occam Lab Pte. Ltd.</p>
+  </div>
+</footer>
+<script src="demo.js"></script>
+</body>
+</html>
